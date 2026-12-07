@@ -1,7 +1,7 @@
 <div align="center">
 
   ### ‧₊˚ ⋅ ♡ ⋅ ˚₊‧ **PUCCA MODE // LARYYBRUNNA** ‧₊˚ ⋅ ♡ ⋅ ˚₊‧
-  <sub>*código, automação, curiosidade e um pouquinho de caos fofo*</sub>
+  <sub>*código, automação, Cyber, pixel designer, curiosidade e um pouquinho de caos fofo*</sub>
 
   <br>
 
@@ -20,8 +20,8 @@
   <tr>
     <td width="52%" valign="top">
 
-### ♡ Sobre mim
-Oi! Sou a **Larissa** (`@Laryybrunna`), explorando o universo da tecnologia, automação com **Python**, desenvolvimento web e estudos na área de **Análise e Desenvolvimento de Sistemas** e segurança digital.
+### Sobre mim >>>
+Oi! Sou a **Larissa** (`@Laryybrunna`), explorando o universo da tecnologia, automação com **Python**, desenvolvimento web e estudos na área de **Análise e Desenvolvimento de Sistemas, estudando cibersegurança e artes digitais únicas...**
 
 Gosto de criar scripts práticos, testar ideias, organizar dados e transformar curiosidade em projeto funcional — sempre com espaço para criatividade e estética.
 
