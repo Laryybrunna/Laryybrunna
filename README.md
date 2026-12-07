@@ -5,7 +5,7 @@
 
   <br><br>
 
-  <img src=".assents/garu.gif" width="135" alt="Pucca pixel art com corações vermelhos" />
+  <img src="./src/garu.gif" width="135" alt="Garu pixel art com corações vermelhos" />
 
   <br><br>
 
