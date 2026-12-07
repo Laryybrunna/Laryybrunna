@@ -5,7 +5,7 @@
 
   <br><br>
 
-  <img src="./assets/pucca.gif" width="135" alt="Pucca pixel art com corações vermelhos" />
+  <img src="./src/pucca.gif" width="135" alt="Pucca pixel art com corações vermelhos" />
 
   <br><br>
 
