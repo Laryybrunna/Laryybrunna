@@ -1,25 +1,58 @@
-## ✧ — Welcome to my profile — ✧
+<div align="center">
 
- <div>
-   <a href="https://github.com/Laryybrunna">
-   <img height="200em" align="center"![laryybrunna GitHub stats] src="https://github-readme-stats.vercel.app/api?username=Laryybrunna&theme=graywhite"/>
-   <img height="200em" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laryybrunna&layout=compact&theme=graywhite"/> 
-   <img height="200em" align="center"![Github streak] src="https://streak-stats.demolab.com/?user=Laryybrunna&theme=graywhite"/>
-</div> 
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- <img align="center" alt="Python" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/python/python-plain.svg">
- <img align="center" alt="Java" height="30" width="40" src=https://github.com/devicons/devicon/blob/master/icons/java/java-plain.svg>
+  ### ‧₊˚ ⋅ ♡ ⋅ ˚₊‧ **PUCCA MODE // LARYYBRUNNA** ‧₊˚ ⋅ ♡ ⋅ ˚₊‧
+  <sub>*código, automação, curiosidade e um pouquinho de caos fofo*</sub>
+
+  <br>
+
+  <img src="https://i.imgur.com/seu-link-ou-envie-no-repo/pucca-hearts.gif" width="135" alt="Pucca pixel art com corações vermelhos" />
+
+  <br><br>
+
+  [![Instagram](https://img.shields.io/badge/Instagram-@lariissa__brunna-E11D48?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lariissa_brunna)
+  [![Email](https://img.shields.io/badge/Gmail-Contato_Direto-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:laryybrunna25@gmail.com)
+
 </div>
- 
+
+---
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+
+### ♡ Sobre mim
+Oi! Sou a **Larissa** (`@Laryybrunna`), explorando o universo da tecnologia, automação com **Python**, desenvolvimento web e estudos na área de **Análise e Desenvolvimento de Sistemas** e segurança digital.
+
+Gosto de criar scripts práticos, testar ideias, organizar dados e transformar curiosidade em projeto funcional — sempre com espaço para criatividade e estética.
+
+### ✦ Stack & Ferramentas
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,java,git,github,linux" alt="Tech Stack" />
+</p>
+
+> *"Onde há vontade e um bom script rodando, sempre dá pra dar um jeito."*
+
+    </td>
+    <td width="48%" valign="top">
+
+### ♥ Stats & Atividade
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Laryybrunna&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FB7185&icon_color=F43F5E&text_color=E4E4E7&ring_color=FB7185" alt="GitHub Stats" />
+
 <br>
- 
-### Redes Abaixo sociais abaixo:
- 
-<div> 
-  <a href="https://instagram.com/lariissa_brunna" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "gmail:laryybrunna25@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laryybrunna&layout=compact&hide_border=true&bg_color=0D1117&title_color=FB7185&text_color=E4E4E7" alt="Top Languages" />
+
+<br>
+
+<img width="100%" src="https://streak-stats.demolab.com/?user=Laryybrunna&hide_border=true&background=0D1117&ring=FB7185&fire=F43F5E&currStreakLabel=FB7185&sideNums=E4E4E7&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <sub>feito com ♡ por <b>Laryybrunna</b> • tema inspirado na pucca</sub>
 </div>
