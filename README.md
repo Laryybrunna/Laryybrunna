@@ -2,7 +2,8 @@
 
   <h3>‧₊˚ ⋅ ♡ ⋅ ˚₊‧ <b>PUCCA MODE // LARYYBRUNNA</b> ‧₊˚ ⋅ ♡ ⋅ ˚₊‧</h3>
   <sub><i>código, automação, curiosidade e um pouquinho de caos fofo</i></sub>
-
+  
+<img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=24&duration=3000&pause=1000&color=FB7185&center=true&vCenter=true&width=520&lines=%E2%99%A1+PUCCA+MODE+%2F%2F+LARYYBRUNNA+%E2%99%A1;c%C3%B3digo%2C+automa%C3%A7%C3%A3o+e+um+pouquinho+de+caos+fofo" alt="PUCCA MODE // LARYYBRUNNA" />
   <br><br>
 
   <img src="./src/garu.gif" width="135" alt="Garu pixel art com corações vermelhos" />
